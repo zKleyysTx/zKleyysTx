@@ -41,7 +41,7 @@
        <img src="https://github.com/user-attachments/assets/714da856-c966-42e3-bf2f-4867c1fac865" width="170" alt="TEC.png"/><br>
         <img src="https://github.com/user-attachments/assets/714da856-c966-42e3-bf2f-4867c1fac865" height="30" alt="Mx.png"/><br>
         <strong>Título Superior</strong><strong> DAW<br></strong> Desarrollo de Aplicaciones Web<br><br>
-        <img src="https://geps.dev/progress/20" width="100" alt="progress-bar"/>
+        <img src="https://geps.dev/progress/30" width="100" alt="progress-bar"/>
       </td>
       <td align="center">
        <img src="https://github.com/user-attachments/assets/93fa026a-92be-4448-9ac7-a62b059b752f" height="50" alt="0.png"/>
